@@ -2,6 +2,8 @@
 
 DSH Host plugin: preflight a plugin bundle before publishing.
 
+![Bundle Doctor demo](docs/demo.gif)
+
 One tool, `bundle_doctor`, checks:
 
 - `package.json` `dsh.bundle.patch`, exports and files
