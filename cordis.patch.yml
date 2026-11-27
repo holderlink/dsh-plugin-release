@@ -1,0 +1,4 @@
+- insert:
+    - id: plugin-release
+      name: '@local/plugin-release'
+      config: {}

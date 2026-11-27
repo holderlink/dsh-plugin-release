@@ -1,0 +1,27 @@
+{
+  "name": "@local/plugin-release",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bundle Doctor: preflight a DSH plugin bundle before publishing it",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "vendor/bundle_doctor.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

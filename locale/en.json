@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bundle Doctor",
+    "description": "Preflight a DSH plugin bundle before publishing: manifest, patch, exports, icon, locale, docs, repo metadata and the market YAML.",
+    "detail": "docs/DETAIL.md"
+  }
+}

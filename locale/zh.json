@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bundle Doctor",
+    "description": "发布 DSH 插件前检查 manifest、patch、exports、图标、locale、文档和仓库元数据，并生成市场 YAML。",
+    "detail": "docs/DETAIL.md"
+  }
+}
